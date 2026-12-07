@@ -1,10 +1,10 @@
-# Hi, I'm [Angela Nguyen] 👋
+# Hi, I'm Angela Nguyen 👋
 
-I'm an Informatics student at the University of Washington (graduating [2027]).
-I enjoy turning messy data into clear answers and building simple, usable web apps.
-I love seeing 
+I'm an Informatics student minoring in data science at the University of Washington graduating in spring 2027.
+I enjoy digging into messy data, building models, and turning the results into clear stories and visuals.
+I love seeing how data can explain why things happen, not just what happened.
 
-I'm looking for **[data analyst] internships and full-time roles**.
+I'm looking for **data analyst internships and full-time roles**.
 
 ## Skills
 **Languages:** SQL · R · Python ·
@@ -16,4 +16,6 @@ I'm looking for **[data analyst] internships and full-time roles**.
 - **[Project Three](link-to-repo)**: 
 
 ## Contact
-📫 [you@example.com](myn.angela05@gmail.com) · [LinkedIn](https://www.linkedin.com/in/angela-nguyen-m/) · [Portfolio](https://amnguyen16.github.io) · [Resume](https://docs.google.com/document/d/1BDcDWj00NkUqfhuHpT0XyaekNpZPoq7uVuRtLduw2YM/edit?usp=sharing)
+📫 [myn.angela05@gmail.com](gmail) · [LinkedIn](https://www.linkedin.com/in/angela-nguyen-m/) · [Portfolio](https://amnguyen16.github.io) · [Resume](https://docs.google.com/document/d/1BDcDWj00NkUqfhuHpT0XyaekNpZPoq7uVuRtLduw2YM/edit?usp=sharing)
+
+*Outside of class: you'll usually find me hiking and exploring the outdoors.*
