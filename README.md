@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm [Angela Nguyen] 👋
 
-<!--
-**amnguyen16/amnguyen16** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an Informatics student at the University of Washington (graduating [2027]).
+I enjoy turning messy data into clear answers and building simple, usable web apps.
+I love seeing 
 
-Here are some ideas to get you started:
+I'm looking for **[data analyst] internships and full-time roles**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+**Languages:** SQL · R · Python ·
+**Tools:** Git · [Tableau / Excel / PowerBI]
+
+## Featured projects
+- **[Project One](https://github.com/amnguyen16/US2015-Airlines-Analysis)**: SQL and Tableau analysis of 5M+ US flights from 2015: which airlines, airports, and months are hit hardest by cancellations and delays, and why.
+- **[Project Two](link-to-repo)**: React quiz app for fragrance beginners, built with a team of 4
+- **[Project Three](link-to-repo)**: 
+
+## Contact
+📫 [you@example.com](myn.angela05@gmail.com) · [LinkedIn](https://www.linkedin.com/in/angela-nguyen-m/) · [Portfolio](https://amnguyen16.github.io) · [Resume](https://docs.google.com/document/d/1BDcDWj00NkUqfhuHpT0XyaekNpZPoq7uVuRtLduw2YM/edit?usp=sharing)
