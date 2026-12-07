@@ -7,8 +7,8 @@ I love seeing how data can explain why things happen, not just what happened.
 I'm looking for **data analyst internships and full-time roles**.
 
 ## Skills
-**Languages:** SQL · R · Python ·
-**Tools:** Git · [Tableau / Excel / PowerBI]
+**Languages:** SQL · R · Python · HTML · CSS
+**Tools:** Git · Tableau · Excel · PowerBI · RStudio · VSCode · PostgreSQL
 
 ## Featured projects
 - **[Project One](https://github.com/amnguyen16/US2015-Airlines-Analysis)**: SQL and Tableau analysis of 5M+ US flights from 2015: which airlines, airports, and months are hit hardest by cancellations and delays, and why.
@@ -16,6 +16,6 @@ I'm looking for **data analyst internships and full-time roles**.
 - **[Project Three](link-to-repo)**: 
 
 ## Contact
-📫 [myn.angela05@gmail.com](gmail) · [LinkedIn](https://www.linkedin.com/in/angela-nguyen-m/) · [Portfolio](https://amnguyen16.github.io) · [Resume](https://docs.google.com/document/d/1BDcDWj00NkUqfhuHpT0XyaekNpZPoq7uVuRtLduw2YM/edit?usp=sharing)
+✉️[myn.angela05@gmail.com](gmail) · [LinkedIn](https://www.linkedin.com/in/angela-nguyen-m/) · [Portfolio](https://amnguyen16.github.io) · [Resume](https://docs.google.com/document/d/1BDcDWj00NkUqfhuHpT0XyaekNpZPoq7uVuRtLduw2YM/edit?usp=sharing)
 
-*Outside of class: you'll usually find me hiking and exploring the outdoors.*
+*Outside of class: you'll usually find me hiking and exploring the outdoors!*
